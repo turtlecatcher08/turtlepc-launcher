@@ -1,0 +1,11 @@
+[Desktop Entry]
+NoDisplay=true
+Version=1.0
+Type=Application
+Name=TurtlePC Hub
+Comment=Local service launcher (port-dashboard /hub)
+Exec=/usr/bin/google-chrome-stable --app=http://127.0.0.1:17390/hub
+Icon=turtlepc-local-hub
+Terminal=false
+Categories=Network;Development;
+StartupNotify=true

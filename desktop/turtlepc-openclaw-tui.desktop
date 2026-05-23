@@ -1,0 +1,12 @@
+[Desktop Entry]
+NoDisplay=true
+Version=1.0
+Type=Application
+Name=OpenClaw TUI
+Comment=OpenClaw terminal UI (gateway)
+Exec=cosmic-term -e /home/turtlepc/.npm-global/bin/openclaw tui
+Icon=turtlepc-openclaw-tui
+Terminal=false
+Categories=Development;System;
+StartupNotify=true
+StartupWMClass=com.system76.CosmicTerm

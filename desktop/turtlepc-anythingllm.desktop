@@ -1,0 +1,11 @@
+[Desktop Entry]
+NoDisplay=true
+Version=1.0
+Type=Application
+Name=AnythingLLM
+Comment=Local AnythingLLM UI
+Exec=/usr/bin/google-chrome-stable --app=http://127.0.0.1:3002/
+Icon=turtlepc-anythingllm
+Terminal=false
+Categories=Network;Development;
+StartupNotify=true

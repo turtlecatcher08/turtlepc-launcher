@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=TurtlePC Sites
+Comment=Local hosted apps and dashboards (searchable)
+Exec=__REPO_ROOT__/scripts/turtlepc-launcher.sh sites
+Icon=turtlepc-sites
+X-COSMIC-Priority=99
+Terminal=false
+Categories=Network;Development;
+StartupNotify=true

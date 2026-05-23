@@ -1,0 +1,11 @@
+[Desktop Entry]
+NoDisplay=true
+Version=1.0
+Type=Application
+Name=Netdata
+Comment=System metrics dashboard
+Exec=/usr/bin/google-chrome-stable --app=http://127.0.0.1:19999/
+Icon=turtlepc-netdata
+Terminal=false
+Categories=Network;Development;
+StartupNotify=true

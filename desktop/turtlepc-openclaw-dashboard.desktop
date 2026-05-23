@@ -1,0 +1,11 @@
+[Desktop Entry]
+NoDisplay=true
+Version=1.0
+Type=Application
+Name=OpenClaw Dashboard
+Comment=OpenClaw Control UI in browser
+Exec=/home/turtlepc/.npm-global/bin/openclaw dashboard
+Icon=turtlepc-openclaw-dashboard
+Terminal=false
+Categories=Network;Development;
+StartupNotify=true

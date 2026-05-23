@@ -1,0 +1,12 @@
+# TurtlePC Sites — local hosted URLs (Chrome app windows)
+# Format: id|label|where|kind|payload
+
+hub|Local hub (all bookmarks)|Chrome|browser|http://127.0.0.1:17390/hub
+port-dashboard|Port dashboard|Chrome|browser|http://127.0.0.1:17390/
+open-webui|Open WebUI|Chrome|browser|http://127.0.0.1:3000/
+excalidraw|Excalidraw|Chrome|browser|http://127.0.0.1:3001/
+anythingllm|AnythingLLM|Chrome|browser|http://127.0.0.1:3002/
+litellm|LiteLLM proxy|Chrome|browser|http://127.0.0.1:4000/
+portall|Portall|Chrome|browser|http://127.0.0.1:8080/
+netdata|Netdata|Chrome|browser|http://127.0.0.1:19999/
+openclaw-dashboard|OpenClaw dashboard|Chrome|exec|/home/turtlepc/.npm-global/bin/openclaw dashboard

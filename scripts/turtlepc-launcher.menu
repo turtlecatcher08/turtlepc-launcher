@@ -1,0 +1,26 @@
+# TurtlePC launcher menu — one dock icon, pick action + where it runs.
+# Format: id|label|where|kind|payload
+# kind: browser | ghostty | exec
+# Lines starting with # are ignored.
+
+hub|Local hub (all bookmarks)|Chrome|browser|http://127.0.0.1:17390/hub
+port-dashboard|Port dashboard|Chrome|browser|http://127.0.0.1:17390/
+open-webui|Open WebUI|Chrome|browser|http://127.0.0.1:3000/
+excalidraw|Excalidraw|Chrome|browser|http://127.0.0.1:3001/
+anythingllm|AnythingLLM|Chrome|browser|http://127.0.0.1:3002/
+litellm|LiteLLM proxy|Chrome|browser|http://127.0.0.1:4000/
+portall|Portall|Chrome|browser|http://127.0.0.1:8080/
+netdata|Netdata|Chrome|browser|http://127.0.0.1:19999/
+
+ollama-list|ollama list|Ghostty|ghostty|ollama list
+ollama-ps|ollama ps|Ghostty|ghostty|ollama ps
+ollama-models|ollama list (verbose)|Ghostty|ghostty|ollama list -v
+nvidia-smi|GPU status (nvidia-smi)|Ghostty|ghostty|nvidia-smi
+docker-ps|Docker containers|Ghostty|ghostty|docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}'
+
+openclaw-tui|OpenClaw TUI|Ghostty|ghostty|/home/turtlepc/.npm-global/bin/openclaw tui
+openclaw-dashboard|OpenClaw dashboard|Chrome|exec|/home/turtlepc/.npm-global/bin/openclaw dashboard
+openclaw-logs|OpenClaw logs (tail)|Ghostty|ghostty|/home/turtlepc/.npm-global/bin/openclaw logs --follow
+
+litellm-compose|LiteLLM compose ps|Ghostty|ghostty|cd /mnt/VolumeAI/CursorAI/litellm && docker compose ps
+portall-compose|Portall compose ps|Ghostty|ghostty|cd /mnt/VolumeAI/CursorAI/Portall && docker compose ps

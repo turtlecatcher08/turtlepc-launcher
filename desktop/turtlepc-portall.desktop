@@ -1,0 +1,11 @@
+[Desktop Entry]
+NoDisplay=true
+Version=1.0
+Type=Application
+Name=Portall
+Comment=Port inventory dashboard
+Exec=/usr/bin/google-chrome-stable --app=http://127.0.0.1:8080/
+Icon=turtlepc-portall
+Terminal=false
+Categories=Network;Development;
+StartupNotify=true

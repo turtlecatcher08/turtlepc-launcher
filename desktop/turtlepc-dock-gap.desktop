@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=│
+Comment=Deprecated — removed from dock (use COSMIC native separators only)
+Exec=true
+Icon=turtlepc-dock-gap
+Terminal=false
+NoDisplay=true
+Categories=Utility;

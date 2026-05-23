@@ -1,0 +1,11 @@
+[Desktop Entry]
+NoDisplay=true
+Version=1.0
+Type=Application
+Name=Open WebUI
+Comment=Local Open WebUI chat
+Exec=/usr/bin/google-chrome-stable --app=http://127.0.0.1:3000/
+Icon=turtlepc-open-webui
+Terminal=false
+Categories=Network;Development;
+StartupNotify=true

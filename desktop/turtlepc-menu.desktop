@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=TurtlePC (legacy)
+Comment=Replaced by TurtlePC Sites + TurtlePC Terminal
+Exec=__REPO_ROOT__/scripts/turtlepc-launcher.sh sites
+Icon=turtlepc-local-hub
+NoDisplay=true
+Terminal=false
+Categories=Development;System;
+StartupNotify=true

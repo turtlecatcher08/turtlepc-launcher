@@ -1,0 +1,12 @@
+# TurtlePC Terminal — commands in Ghostty (122×25)
+# Format: id|label|where|kind|payload
+
+ollama-list|ollama list|Ghostty|ghostty|ollama list
+ollama-ps|ollama ps|Ghostty|ghostty|ollama ps
+ollama-models|ollama list (verbose)|Ghostty|ghostty|ollama list -v
+nvidia-smi|GPU status (nvidia-smi)|Ghostty|ghostty|nvidia-smi
+docker-ps|Docker containers|Ghostty|ghostty|docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}'
+openclaw-tui|OpenClaw TUI|Ghostty|ghostty|/home/turtlepc/.npm-global/bin/openclaw tui
+openclaw-logs|OpenClaw logs (tail)|Ghostty|ghostty|/home/turtlepc/.npm-global/bin/openclaw logs --follow
+litellm-compose|LiteLLM compose ps|Ghostty|ghostty|cd /mnt/VolumeAI/CursorAI/litellm && docker compose ps
+portall-compose|Portall compose ps|Ghostty|ghostty|cd /mnt/VolumeAI/CursorAI/Portall && docker compose ps

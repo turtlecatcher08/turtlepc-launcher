@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=TurtlePC Terminal
+Comment=Terminal commands in Ghostty (searchable)
+Exec=__REPO_ROOT__/scripts/turtlepc-launcher.sh term
+Icon=turtlepc-term
+X-COSMIC-Priority=100
+Terminal=false
+Categories=Development;System;
+StartupNotify=true
